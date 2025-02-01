@@ -1,1 +1,1 @@
-© 2024 JT Studios. All rights reserved.
+© 2025 JT Studios. All rights reserved.
