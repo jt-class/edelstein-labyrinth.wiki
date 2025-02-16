@@ -46,7 +46,7 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
 - **Basic Projectile** – Half Done (prototype)  
   - The basic projectile is manually shot, whereas it should be automatically fired when an enemy is nearby.  
 ##### February 16, 2025
-- **Level 3 Map Design** - Level 1 - Level 10 Added (prototype)
+- **Level 3 Map Design** - Room 1 - Room 10 Added (prototype)
 
 #### Features in Progress  
 ### Game Design
