@@ -39,21 +39,41 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
 ### Task Tracking
 
 #### Features Implemented  
-##### February 14, 2025
+#### February 14, 2025
 - **Basic Character Movement** – Half Done (prototype)  
   - The character is facing where the mouse cursor is, whereas it should be facing where the joystick is pointing.  
 
 - **Basic Projectile** – Half Done (prototype)  
   - The basic projectile is manually shot, whereas it should be automatically fired when an enemy is nearby.  
-##### February 16, 2025
+
+#### February 16, 2025
 - **Level 3 Map Design** - Room 1 - Room 10 Added (prototype)
+#### February 17, 2025
+- **Added Enemies and Sorting Layer** - Half Done (Prototype)
+  - The enemies should spawn at a random location in the room rather than being present from the start.
+- **Projectile** - Half Done
+  - Projectile should be homing instead of directional. (Depends on the weapon)
+###### For Game Design
+- The Togepi sprites should include a running animation.
+- Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
+[Terrain Image](https://github.com/user-attachments/assets/66062e41-ebf8-446e-a488-cd512feddaab)
 
 #### Features in Progress  
 ### Game Design
 - **Map Tiles** - In Progress  
 - **Map Design** – In Progress 
 - **Other Map in progress...**
+
+
+
 ### Game Play
 
-### Bugs/Issues  
-_(To be listed)_
+## Bugs/Issues  
+#### March 11, 2025
+### Game Play
+- **Togepi Damage - Status ( Mild )** 
+  - The Togepi can deal damage to the player, but there is no animation or visual indicator to show that the player has taken damage.
+### Game Design
+- **Terrain - Status ( Mild )**
+  - Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
+[Terrain Image](https://github.com/user-attachments/assets/66062e41-ebf8-446e-a488-cd512feddaab)
