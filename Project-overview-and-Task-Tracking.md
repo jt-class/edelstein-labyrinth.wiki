@@ -56,11 +56,11 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
 #### March 24, 2025
 - **Leveling System Added**
   - Experience (EXP) tracks progress toward leveling up. Killing mobs increases EXP, and reaching the required amount triggers a level-up.
-  - ### Moderate Bug Listed in Bug section
+  - **Moderate Bug Listed in Bug section**
 - **Health Bar**
   - The health bar represents the player's current vitality or life. It decreases when the player takes damage and is restored through healing or other 
     means. When it reaches zero, the player typically dies or loses the game.
-  - ### Since the asset team has nothing to provide at the moment for the hit indicator animation, the health bar serves as the other indicator for this issue.
+  - **Since the asset team has nothing to provide at the moment for the hit indicator animation, the health bar serves as the other indicator for this issue.**
 
 ###### For Game Design
 - The Togepi sprites should include a running animation.
