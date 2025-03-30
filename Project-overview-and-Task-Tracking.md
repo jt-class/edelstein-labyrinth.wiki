@@ -9,13 +9,13 @@
 | Role        | Game Design  | Game Play   | Tester    | SFX       |
 |------------|-------------|-------------|-----------|-----------|
 | **Leader**  | Laguio      | Francisco   | Miranda   | Leuterio  |
-| **Members** | Crespo      | Adriano     | Escaret   | -         |
-|            | Santos      | Bernat      | Intia     | -         |
-|            | Palma       | Burgos      | Samonte   | -         |
-|            | Nicolas     | Fernandez   | Campos    | -         |
-|            | Tacuyan     | Lao         | Lorenzo   | -         |
-|            | Guido       | Luceño      | Quindao   | -         |
-|            | Saylon      | Penit       | Espinosa  | -         |
+| **Members** | Crespo      | Adriano     |Samonte | -         |
+|            | Santos      | Bernat      |Luceno | -         |
+|            | Palma       | Burgos      | | -         |
+|            | Nicolas     | Fernandez   | | -         |
+|            | Tacuyan     | Lao         | | -         |
+|            | Guido       | Luceño      | | -         |
+|            | Saylon      | Penit       | | -         |
 |            | Oania       | Sebastian   | -         | -         |
 |            | Romero      | Solis       | -         | -         |
 
@@ -53,6 +53,16 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
   - The enemies should spawn at a random location in the room rather than being present from the start.
 - **Projectile** - Half Done
   - Projectile should be homing instead of directional. (Depends on the weapon)
+#### March 24, 2025
+- **Leveling System Added**
+  - Experience (EXP) tracks progress toward leveling up. Killing mobs increases EXP, and reaching the required amount triggers a level-up.
+  - ### Moderate Bug Listed in Bug section
+- **Health Bar**
+  - The health bar represents the player's current vitality or life. It decreases when the player takes damage and is restored through healing or other 
+    means. When it reaches zero, the player typically dies or loses the game.
+  - ### Since the asset team has nothing to provide at the moment for the hit indicator animation, the health bar serves as the other indicator for this issue.
+- **
+
 ###### For Game Design
 - The Togepi sprites should include a running animation.
 - Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
@@ -71,9 +81,18 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
 ## Bugs/Issues  
 #### March 11, 2025
 ### Game Play
-- **Togepi Damage - Status ( Mild )** 
+- 🟡 **Togepi Damage - Status ( Mild )** 
   - The Togepi can deal damage to the player, but there is no animation or visual indicator to show that the player has taken damage.
+### March 23, 2025
+- 🟡 **Main Menu Music Overlays in Gameplay - Status ( Mild )**
+  - When inside the main menu, the background music plays clearly and smoothly. However, after pressing the Play button and transitioning to Level 1, the 
+    main menu music continues to play, causing an audio overlay with the in-game sounds.
+#### March 24, 2025
+- 🟠 **Attacks Deal Damage Even When Missing Mobs - Status ( Moderatew )**
+  -When the player attacks in a certain direction, the mob takes damage even if the attack does not visually connect with it. This suggests that the 
+   attack hitbox might be larger than intended or misaligned with the player's actual attack animation.
+
 ### Game Design
-- **Terrain - Status ( Mild )**
+- 🟡 **Terrain - Status ( Mild )**
   - Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
 [Terrain Image](https://github.com/user-attachments/assets/66062e41-ebf8-446e-a488-cd512feddaab)
