@@ -82,7 +82,7 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
 ### Game Play
 - 🟡 **Togepi Damage - Status ( Mild )** 
   - The Togepi can deal damage to the player, but there is no animation or visual indicator to show that the player has taken damage.
-### March 23, 2025
+#### March 23, 2025
 - 🟡 **Main Menu Music Overlays in Gameplay - Status ( Mild )**
   - When inside the main menu, the background music plays clearly and smoothly. However, after pressing the Play button and transitioning to Level 1, the 
     main menu music continues to play, causing an audio overlay with the in-game sounds.
