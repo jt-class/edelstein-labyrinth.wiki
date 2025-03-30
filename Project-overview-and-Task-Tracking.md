@@ -5,19 +5,18 @@
 **Start Date:** January 20, 2025  
 
 ## Team Department and Team Members  
-
-| Role        | Game Design  | Game Play   | Tester    | SFX       |
-|------------|-------------|-------------|-----------|-----------|
-| **Leader**  | Laguio      | Francisco   | Miranda   | Leuterio  |
-| **Members** | Crespo      | Adriano     |Samonte | -         |
-|            | Santos      | Bernat      |Luceno | -         |
-|            | Palma       | Burgos      | | -         |
-|            | Nicolas     | Fernandez   | | -         |
-|            | Tacuyan     | Lao         | | -         |
-|            | Guido       | Luceño      | | -         |
-|            | Saylon      | Penit       | | -         |
-|            | Oania       | Sebastian   | -         | -         |
-|            | Romero      | Solis       | -         | -         |
+| Role        | Game Design  | Game Play   | Tester    | SFX       | Asset       |
+|-------------|--------------|-------------|-----------|-----------|-------------|
+| **Leader**  | Laguio       | Francisco   | Miranda   | Leuterio  | Lao         |
+| **Members** | Crespo       | Adriano     | Samonte   | -         | Espinosa    |
+|             | Santos       | Bernat      | Luceno    | -         | Escaret     |
+|             | Palma        | Burgos      | -         | -         | Burgos      |
+|             | Nicolas      | Fernandez   | -         | -         | Solis       |
+|             | Tacuyan      | Lao         | -         | -         | Quindao     |
+|             | Guido        | Luceño      | -         | -         | Adriano     |
+|             | Saylon       | Penit       | -         | -         | Lorenzo     |
+|             | Oania        | Sebastian   | -         | -         | Campos      |
+|             | Romero       | Solis       | -         | -         |             |
 
 ---
 
@@ -61,7 +60,6 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
   - The health bar represents the player's current vitality or life. It decreases when the player takes damage and is restored through healing or other 
     means. When it reaches zero, the player typically dies or loses the game.
   - ### Since the asset team has nothing to provide at the moment for the hit indicator animation, the health bar serves as the other indicator for this issue.
-- **
 
 ###### For Game Design
 - The Togepi sprites should include a running animation.
@@ -99,13 +97,14 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
    - When the player reaches level 6, the experience bar follows the player's movement. When the player moves left, the experience decreases, but when 
       the player moves right, the experience increases.
 
-#### Bug Demonstration:
+#### Bug Demonstration 1:
 
 https://github.com/user-attachments/assets/dcf063b5-c87a-4294-8118-68aa28bddce9
+
 -   🟡 **Togepi Pass walls**
     - The togepi or mob to pass through terrain and walls where it shouldn't, causing unintended movement through obstacles.
 
-#### Bug Demonstration:
+#### Bug Demonstration 2:
 
 https://github.com/user-attachments/assets/d115d0a9-8ced-44d9-beaf-9a2725b8c27f
 
