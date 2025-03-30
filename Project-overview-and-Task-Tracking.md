@@ -89,10 +89,30 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
     main menu music continues to play, causing an audio overlay with the in-game sounds.
 #### March 24, 2025
 - 🟠 **Attacks Deal Damage Even When Missing Mobs - Status ( Moderatew )**
-  -When the player attacks in a certain direction, the mob takes damage even if the attack does not visually connect with it. This suggests that the 
+  - When the player attacks in a certain direction, the mob takes damage even if the attack does not visually connect with it. This suggests that the 
    attack hitbox might be larger than intended or misaligned with the player's actual attack animation.
+- 🟡 **MainMenu Music Overlaying To Gameplay - Status ( Mild )**
+   - When inside the main menu, the background music plays clearly and smoothly. However, after pressing the Play button and transitioning to Level 1, 
+     the main menu music continues to play, causing an audio overlay with the in-game sounds.
+#### March 30, 2025
+-  🟠 **Experience bar - Status ( Moderate )**
+   - When the player reaches level 6, the experience bar follows the player's movement. When the player moves left, the experience decreases, but when 
+      the player moves right, the experience increases.
+
+#### Bug Demonstration:
+
+https://github.com/user-attachments/assets/dcf063b5-c87a-4294-8118-68aa28bddce9
+-   🟡 **Togepi Pass walls**
+    - The togepi or mob to pass through terrain and walls where it shouldn't, causing unintended movement through obstacles.
+
+#### Bug Demonstration:
+
+https://github.com/user-attachments/assets/d115d0a9-8ced-44d9-beaf-9a2725b8c27f
 
 ### Game Design
 - 🟡 **Terrain - Status ( Mild )**
   - Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
+
+#### Bug Demonstration: 
+
 [Terrain Image](https://github.com/user-attachments/assets/66062e41-ebf8-446e-a488-cd512feddaab)
