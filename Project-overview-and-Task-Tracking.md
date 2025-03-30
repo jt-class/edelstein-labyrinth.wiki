@@ -6,17 +6,18 @@
 
 ## Team Department and Team Members  
 | Role        | Game Design  | Game Play   | Tester    | SFX       | Asset       |
-|-------------|--------------|-------------|-----------|-----------|-------------|
-| **Leader**  | Laguio       | Francisco   | Miranda   | Leuterio  | Lao         |
-| **Members** | Crespo       | Adriano     | Samonte   | -         | Espinosa    |
-|             | Santos       | Bernat      | Luceno    | -         | Escaret     |
-|             | Palma        | Burgos      | -         | -         | Burgos      |
-|             | Nicolas      | Fernandez   | -         | -         | Solis       |
-|             | Tacuyan      | Lao         | -         | -         | Quindao     |
-|             | Guido        | Luceño      | -         | -         | Adriano     |
-|             | Saylon       | Penit       | -         | -         | Lorenzo     |
-|             | Oania        | Sebastian   | -         | -         | Campos      |
-|             | Romero       | Solis       | -         | -         |             |
+|------------ |------------ |------------ |---------- |---------- |------------ |
+| **Leader**  | Laguio      | Francisco   | Miranda   | Leuterio  | Lao         |
+| **Members** | Crespo      | Bernat      | Samonte   | -         | Espinosa    |
+|            | Santos      | Luceño      | Luceno    | -         | Escaret     |
+|            | Palma       | Penit       | -         | -         | Burgos      |
+|            | Nicolas     | Sebastian   | -         | -         | Solis       |
+|            | Tacuyan     | Fernandez   | -         | -         | Quindao     |
+|            | Guido       | -           | -         | -         | Adriano     |
+|            | Saylon      | -           | -         | -         | Lorenzo     |
+|            | Oania       | -           | -         | -         | Campos      |
+|            | Romero      | -           | -         | -         |            |
+
 
 ---
 
