@@ -62,6 +62,9 @@ Strategic spellcasting and quick reflexes are key to survival in this ever-chang
     means. When it reaches zero, the player typically dies or loses the game.
   - **Since the asset team has nothing to provide at the moment for the hit indicator animation, the health bar serves as the other indicator for this issue.**
 
+#### June 1, 2025
+- **Level 6 Map Design** - Room 1 - Room 10 Added
+
 ###### For Game Design
 - The Togepi sprites should include a running animation.
 - Some parts of the terrain, especially the elevated area, look like they can be walked on but shouldn't be. The player should stop at the edge of the elevation rather than further inside it. The current boundary should be adjusted to better align with the base of the elevated terrain.
